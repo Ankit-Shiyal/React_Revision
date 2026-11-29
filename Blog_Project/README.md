@@ -181,21 +181,6 @@ Important: The backend must independently verify blog ownership. Frontend checks
 | npm run preview | Preview production build |
 | npm run lint | Run ESLint |
 
-## Deployment
-
-The frontend can be deployed using:
-
-- Vercel
-- Netlify
-
-Before deployment:
-
-1. Configure the correct backend URL.
-2. Add the VITE_BASE_URL environment variable.
-3. Build the application using npm run build.
-4. Deploy the generated production build.
-
-The backend must be deployed and configured separately.
 
 ## Security Notes
 
