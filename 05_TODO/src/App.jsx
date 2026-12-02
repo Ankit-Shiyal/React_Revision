@@ -35,10 +35,10 @@ const App = () => {
         prev.map((t) =>
           t.id === editVal.id
             ? {
-                ...t,
-                task: input.task,
-                description: input.description
-              }
+              ...t,
+              task: input.task,
+              description: input.description
+            }
             : t
         )
       );
@@ -67,20 +67,21 @@ const App = () => {
     setEditVal(selectedTodo);
   };
 
-  return (
-    <>
-    <h1>TODO</h1>
-      <AddTask
-        handelAdd={handelAdd}
-        editVal={editVal}
-      />
+  return (<>
+    <div className="container mt-4">
+      <h1 className="text-center mb-4">TODO</h1>
 
-      <ListTodo
-        todos={todos}
-        handelDelete={handelDelete}
-        handelEdit={handelEdit}
-      />
-    </>
+      <AddTask handelAdd={handelAdd} editVal={editVal} />
+
+      <div className="mt-4">
+        <ListTodo
+          todos={todos}
+          handelDelete={handelDelete}
+          handelEdit={handelEdit}
+        />
+      </div>
+    </div>
+  </>
   )
 }
 
